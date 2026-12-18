@@ -106,8 +106,8 @@ I enjoy working with data to understand business problems and discover meaningfu
 - Interactive reports
 - Performance monitoring
 
-[View Project →]([Dashboard.pdf](https://github.com/user-attachments/files/36530430/Dashboard.pdf)
-)
+[View Project →](https://github.com/user-attachments/files/36530430/Dashboard.pdf)
+
 
 </td>
 </tr>
