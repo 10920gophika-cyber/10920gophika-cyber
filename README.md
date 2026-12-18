@@ -1,17 +1,21 @@
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0B1B35&height=160&section=header&text=GOPHIKA&fontSize=48&fontColor=E6E6FA&fontAlignY=48&desc=DATA%20ANALYST%20%7C%20PYTHON%20%7C%20SQL%20%7C%20POWER%20BI&descSize=13&descAlignY=75" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:071426,40:0B1B35,75:164E63,100:0D9488&height=210&section=header&text=GOPHIKA&fontSize=54&fontColor=E6F7FF&fontAlignY=38&desc=DATA%20ANALYST%20%7C%20PYTHON%20%7C%20SQL%20%7C%20POWER%20BI&descSize=14&descAlignY=60&animation=fadeIn" width="100%"/>
 
 ### Turning data into meaningful insights.
 
-[![Profile Views](https://komarev.com/ghpvc/?username=10920gophika-cyberE&color=8B5CF6&style=flat-square)](https://github.com/10920gophika-cyber)
+<p>
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=17&duration=3000&pause=1000&color=5EEAD4&center=true&vCenter=true&width=550&lines=Exploring+Data+%7C+Finding+Patterns;Python+%7C+SQL+%7C+Power+BI;Learning+%7C+Analysing+%7C+Growing" />
+</p>
+
+<img src="https://komarev.com/ghpvc/?username=10920gophika-cyberE&label=PROFILE+VIEWS&color=0D9488&style=flat-square"/>
 
 </div>
 
 ---
 
-## 01 / ABOUT ME
+## <img src="https://img.shields.io/badge/01-ABOUT%20ME-0B1B35?style=flat-square" />
 
 I'm an aspiring Data Analyst interested in exploring datasets, identifying patterns and communicating insights through data visualization.
 
@@ -24,90 +28,103 @@ I enjoy working with data to understand business problems and discover meaningfu
 
 ---
 
-## 02 / TECHNICAL TOOLKIT
+## <img src="https://img.shields.io/badge/02-TECHNICAL%20TOOLKIT-0B1B35?style=flat-square" />
 
-**Programming & Querying**
+### 💻 Programming & Querying
 
-![Python](https://img.shields.io/badge/Python-1E293B?style=flat-square&logo=python&logoColor=3776AB)
-![SQL](https://img.shields.io/badge/SQL-1E293B?style=flat-square&logo=postgresql&logoColor=00B8D9)
+<p>
+<img src="https://img.shields.io/badge/Python-0B1B35?style=for-the-badge&logo=python&logoColor=5EEAD4"/>
+<img src="https://img.shields.io/badge/SQL-0B1B35?style=for-the-badge&logo=postgresql&logoColor=38BDF8"/>
+</p>
 
-**Data Analysis**
+### 📊 Data Analysis
 
-![Pandas](https://img.shields.io/badge/Pandas-1E293B?style=flat-square&logo=pandas&logoColor=9B8AFB)
-![NumPy](https://img.shields.io/badge/NumPy-1E293B?style=flat-square&logo=numpy&logoColor=4DABCF)
-![Excel](https://img.shields.io/badge/Excel-1E293B?style=flat-square&logo=microsoftexcel&logoColor=21A366)
+<p>
+<img src="https://img.shields.io/badge/Pandas-0B1B35?style=for-the-badge&logo=pandas&logoColor=C4B5FD"/>
+<img src="https://img.shields.io/badge/NumPy-0B1B35?style=for-the-badge&logo=numpy&logoColor=38BDF8"/>
+<img src="https://img.shields.io/badge/Excel-0B1B35?style=for-the-badge&logo=microsoftexcel&logoColor=34D399"/>
+</p>
 
-**Visualization**
+### 📈 Data Visualization
 
-![Power BI](https://img.shields.io/badge/Power_BI-1E293B?style=flat-square&logo=powerbi&logoColor=F2C811)
-![Tableau](https://img.shields.io/badge/Tableau-1E293B?style=flat-square&logo=tableau&logoColor=E97627)
-![Matplotlib](https://img.shields.io/badge/Matplotlib-1E293B?style=flat-square)
+<p>
+<img src="https://img.shields.io/badge/Power%20BI-0B1B35?style=for-the-badge&logo=powerbi&logoColor=FACC15"/>
+<img src="https://img.shields.io/badge/Tableau-0B1B35?style=for-the-badge&logo=tableau&logoColor=FB923C"/>
+<img src="https://img.shields.io/badge/Matplotlib-0B1B35?style=for-the-badge&logoColor=38BDF8"/>
+<img src="https://img.shields.io/badge/Seaborn-0B1B35?style=for-the-badge&logoColor=5EEAD4"/>
+</p>
 
-**Tools**
+### ⚙️ Tools
 
-![Git](https://img.shields.io/badge/Git-1E293B?style=flat-square&logo=git&logoColor=F05032)
-![GitHub](https://img.shields.io/badge/GitHub-1E293B?style=flat-square&logo=github&logoColor=FFFFFF)
-![Jupyter](https://img.shields.io/badge/Jupyter-1E293B?style=flat-square&logo=jupyter&logoColor=F37626)
+<p>
+<img src="https://img.shields.io/badge/Git-0B1B35?style=for-the-badge&logo=git&logoColor=FB923C"/>
+<img src="https://img.shields.io/badge/GitHub-0B1B35?style=for-the-badge&logo=github&logoColor=FFFFFF"/>
+<img src="https://img.shields.io/badge/Jupyter-0B1B35?style=for-the-badge&logo=jupyter&logoColor=FBBF24"/>
+</p>
 
 ---
 
-## 03 / SELECTED PROJECTS
+## <img src="https://img.shields.io/badge/03-SELECTED%20PROJECTS-0B1B35?style=flat-square" />
 
 <table>
 <tr>
 <td width="50%" valign="top">
 
-### 01. Sales Performance Analysis
+### 📊 01. Sales Performance Analysis
 
-**Tools:** SQL · Power BI · Excel
+<img src="https://img.shields.io/badge/POWER%20BI-0B1B35?style=flat-square&logo=powerbi&logoColor=FACC15"/>
+<img src="https://img.shields.io/badge/SQL-0B1B35?style=flat-square&logo=postgresql&logoColor=38BDF8"/>
 
 - Sales trend analysis
 - Revenue and profit analysis
 - Business performance metrics
 
-[View Project →](https://github.com/10920gophika-cyber)
+[↗ View Project](https://github.com/10920gophika-cyber)
 
 </td>
 <td width="50%" valign="top">
 
-### 02. Exploratory Data Analysis
+### 🐍 02. Exploratory Data Analysis
 
-**Tools:** Python · Pandas · Seaborn
+<img src="https://img.shields.io/badge/PYTHON-0B1B35?style=flat-square&logo=python&logoColor=5EEAD4"/>
+<img src="https://img.shields.io/badge/PANDAS-0B1B35?style=flat-square&logo=pandas&logoColor=C4B5FD"/>
 
 - Data cleaning
 - Exploratory analysis
 - Data visualization
 
-[View Project →](https://github.com/10920gophika-cyber)
+[↗ View Project](https://github.com/10920gophika-cyber)
 
 </td>
 </tr>
+
 <tr>
 <td width="50%" valign="top">
 
-### 03. Customer Behaviour Analysis
+### 👥 03. Customer Behaviour Analysis
 
-**Tools:** Python · SQL
+<img src="https://img.shields.io/badge/PYTHON-0B1B35?style=flat-square&logo=python&logoColor=5EEAD4"/>
+<img src="https://img.shields.io/badge/SQL-0B1B35?style=flat-square&logo=postgresql&logoColor=38BDF8"/>
 
 - Customer segmentation
 - Purchase pattern analysis
 - Business insights
 
-[View Project →](https://github.com/10920gophika-cyber)
+[↗ View Project](https://github.com/10920gophika-cyber)
 
 </td>
 <td width="50%" valign="top">
 
-### 04. Business Intelligence Dashboard
+### 📈 04. Business Intelligence Dashboard
 
-**Tools:** Power BI · Excel
+<img src="https://img.shields.io/badge/POWER%20BI-0B1B35?style=flat-square&logo=powerbi&logoColor=FACC15"/>
+<img src="https://img.shields.io/badge/EXCEL-0B1B35?style=flat-square&logo=microsoftexcel&logoColor=34D399"/>
 
 - KPI tracking
 - Interactive reports
 - Performance monitoring
 
-[View Project →](https://github.com/user-attachments/files/36530430/Dashboard.pdf)
-
+[↗ View Dashboard](https://github.com/user-attachments/files/36530430/Dashboard.pdf)
 
 </td>
 </tr>
@@ -115,35 +132,45 @@ I enjoy working with data to understand business problems and discover meaningfu
 
 ---
 
-## 04 / GITHUB ACTIVITY
+## <img src="https://img.shields.io/badge/04-GITHUB%20ACTIVITY-0B1B35?style=flat-square" />
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=10920gophika-cyber&show_icons=true&hide_border=true&bg_color=0B1B35&title_color=8B5CF6&icon_color=2DD4BF&text_color=CBD5E1" width="49%"/>
+<img src="https://github-readme-stats.vercel.app/api?username=10920gophika-cyber&show_icons=true&hide_border=true&bg_color=0B1B35&title_color=5EEAD4&icon_color=A78BFA&text_color=CBD5E1&ring_color=5EEAD4" width="49%"/>
 
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=10920gophika-cyber&layout=compact&hide_border=true&bg_color=0B1B35&title_color=8B5CF6&text_color=CBD5E1" width="42%"/>
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=10920gophika-cyber&layout=compact&hide_border=true&bg_color=0B1B35&title_color=5EEAD4&text_color=CBD5E1" width="42%"/>
 
 </div>
 
 ---
 
-## 05 / CURRENTLY LEARNING
+## <img src="https://img.shields.io/badge/05-CURRENTLY%20LEARNING-0B1B35?style=flat-square" />
 
-- Advanced SQL and database querying
-- Statistical analysis
-- Data storytelling
-- Business Intelligence
+| Area | Focus |
+|:---|:---|
+| SQL | Advanced queries and database analysis |
+| Statistics | Statistical analysis |
+| Visualization | Data storytelling |
+| Business Intelligence | Dashboard development |
 
 ---
 
-## 06 / LET'S CONNECT
-
-[![LinkedIn](www.linkedin.com/in/gophika-s-aa4072288)
-
-[![Email](https://img.shields.io/badge/Email-Contact-8B5CF6?style=flat-square&logo=gmail)](10920gophika@gmail.com)
+## <img src="https://img.shields.io/badge/06-LET'S%20CONNECT-0B1B35?style=flat-square" />
 
 <div align="center">
 
-*Always curious. Always learning. Always exploring data.*
+<a href="https://www.linkedin.com/in/gophika-s-aa4072288/">
+<img src="https://img.shields.io/badge/LinkedIn-Connect-0B1B35?style=for-the-badge&logo=linkedin&logoColor=38BDF8"/>
+</a>
+
+<a href="mailto:10920gophika@gmail.com">
+<img src="https://img.shields.io/badge/Gmail-Contact-0B1B35?style=for-the-badge&logo=gmail&logoColor=FB7185"/>
+</a>
+
+<br/><br/>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D9488,50:164E63,100:071426&height=110&section=footer" width="100%"/>
+
+**Always curious. Always learning. Always exploring data.**
 
 </div>
