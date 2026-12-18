@@ -1,7 +1,7 @@
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0D1117&height=160&section=header&text=GOPHIKA&fontSize=48&fontColor=E6E6FA&fontAlignY=48&desc=DATA%20ANALYST%20%7C%20PYTHON%20%7C%20SQL%20%7C%20POWER%20BI&descSize=13&descAlignY=75" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0B1B35&height=160&section=header&text=GOPHIKA&fontSize=48&fontColor=E6E6FA&fontAlignY=48&desc=DATA%20ANALYST%20%7C%20PYTHON%20%7C%20SQL%20%7C%20POWER%20BI&descSize=13&descAlignY=75" width="100%"/>
 
 ### Turning data into meaningful insights.
 
@@ -119,9 +119,9 @@ I enjoy working with data to understand business problems and discover meaningfu
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=10920gophika-cyber&show_icons=true&hide_border=true&bg_color=0D1117&title_color=8B5CF6&icon_color=2DD4BF&text_color=CBD5E1" width="49%"/>
+<img src="https://github-readme-stats.vercel.app/api?username=10920gophika-cyber&show_icons=true&hide_border=true&bg_color=0B1B35&title_color=8B5CF6&icon_color=2DD4BF&text_color=CBD5E1" width="49%"/>
 
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=10920gophika-cyber&layout=compact&hide_border=true&bg_color=0D1117&title_color=8B5CF6&text_color=CBD5E1" width="42%"/>
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=10920gophika-cyber&layout=compact&hide_border=true&bg_color=0B1B35&title_color=8B5CF6&text_color=CBD5E1" width="42%"/>
 
 </div>
 
