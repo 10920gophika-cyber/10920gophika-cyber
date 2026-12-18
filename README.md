@@ -1,7 +1,7 @@
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0D1117&height=160&section=header&text=GOPHIKA S&fontSize=48&fontColor=E6E6FA&fontAlignY=48&desc=DATA%20ANALYST%20%7C%20PYTHON%20%7C%20SQL%20%7C%20POWER%20BI&descSize=13&descAlignY=75" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0D1117&height=160&section=header&text=GOPHIKA&fontSize=48&fontColor=E6E6FA&fontAlignY=48&desc=DATA%20ANALYST%20%7C%20PYTHON%20%7C%20SQL%20%7C%20POWER%20BI&descSize=13&descAlignY=75" width="100%"/>
 
 ### Turning data into meaningful insights.
 
